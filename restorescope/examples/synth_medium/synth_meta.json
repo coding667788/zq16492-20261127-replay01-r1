@@ -1,0 +1,116 @@
+{
+  "scale": "medium",
+  "seed": 20261127,
+  "counts": {
+    "users": 40,
+    "groups": 13,
+    "base_groups": 12,
+    "restore_group": "g_restore",
+    "objects": 480,
+    "entries_before": 504,
+    "entries_after": 507,
+    "sensitive": 8,
+    "business": 10,
+    "candidates": 16
+  },
+  "group_cycles": [
+    "g000 <-> g003"
+  ],
+  "hardlinks": [
+    "obj_file_000024 -> root/d00001/d00008/d00044/d00059/alias_00000",
+    "obj_file_000219 -> root/d00001/d00007/d00009/d00011/d00021/alias_00001",
+    "obj_file_000144 -> root/d00002/d00042/alias_00002",
+    "obj_file_000351 -> root/d00001/d00007/d00009/alias_00003",
+    "obj_file_000131 -> root/d00002/d00010/d00027/alias_00004",
+    "obj_file_000219 -> root/d00002/d00010/alias_00005",
+    "obj_file_000294 -> root/d00001/d00007/d00009/alias_00006",
+    "obj_file_000351 -> root/d00001/d00007/d00018/alias_00007",
+    "obj_file_000345 -> root/d00002/d00042/d00055/alias_00008",
+    "obj_file_000207 -> root/d00001/d00007/d00009/d00011/d00033/d00035/d00077/alias_00009",
+    "obj_file_000246 -> root/d00003/d00017/d00028/alias_00010",
+    "obj_file_000111 -> root/d00002/d00042/alias_00011",
+    "obj_file_000170 -> root/d00001/d00007/d00009/d00011/d00033/d00035/d00047/d00051/d00061/alias_00012",
+    "obj_file_000385 -> root/d00003/d00004/d00048/alias_00013",
+    "obj_file_000256 -> root/d00001/d00032/alias_00014",
+    "obj_file_000143 -> root/d00002/d00069/alias_00015",
+    "obj_file_000000 -> root/d00001/d00007/d00009/d00011/d00033/d00035/d00047/d00051/d00079/alias_00016",
+    "obj_file_000119 -> root/d00001/d00008/d00016/alias_00017",
+    "obj_file_000139 -> root/d00003/d00004/d00014/d00022/alias_00018",
+    "obj_file_000342 -> root/d00002/alias_00019"
+  ],
+  "inherit_breaks": [
+    "root/d00001/d00007/d00018/d00020/d00026",
+    "root/d00001/d00007/d00009/d00045",
+    "root/d00001/d00007/d00009/d00011/d00013/d00037"
+  ],
+  "flaws": [
+    "entry_missing_parent: e_orphan_1",
+    "object_type_conflict: e_conflict_dir"
+  ],
+  "exposure_plan": [
+    {
+      "oid": "obj_file_000266",
+      "entry_id": "e_file_000266",
+      "path": "root/d00001/d00032/d00034/f000266.dat",
+      "layer": "path",
+      "pre_rule": "pr_pre_deny_000",
+      "dir": "root/d00001/d00032/d00034"
+    },
+    {
+      "oid": "obj_file_000027",
+      "entry_id": "e_file_000027",
+      "path": "root/d00001/d00007/d00009/d00011/d00013/f000027.dat",
+      "layer": "object",
+      "pre_rule": "or_pre_deny_001",
+      "dir": "root/d00001/d00007/d00009/d00011/d00013"
+    },
+    {
+      "oid": "obj_file_000000",
+      "entry_id": "e_file_000000",
+      "path": "root/d00001/d00007/d00009/d00011/d00033/d00035/d00047/d00051/d00061/f000000.dat",
+      "layer": "path",
+      "pre_rule": "pr_pre_deny_002",
+      "dir": "root/d00001/d00007/d00009/d00011/d00033/d00035/d00047/d00051/d00061"
+    },
+    {
+      "oid": "obj_file_000397",
+      "entry_id": "e_file_000397",
+      "path": "root/d00006/f000397.dat",
+      "layer": "object",
+      "pre_rule": "or_pre_deny_003",
+      "dir": "root/d00006"
+    },
+    {
+      "oid": "obj_file_000192",
+      "entry_id": "e_file_000192",
+      "path": "root/d00003/d00017/d00028/d00075/f000192.dat",
+      "layer": "path",
+      "pre_rule": "pr_pre_deny_004",
+      "dir": "root/d00003/d00017/d00028/d00075"
+    },
+    {
+      "oid": "obj_file_000332",
+      "entry_id": "e_file_000332",
+      "path": "root/d00001/d00007/d00018/f000332.dat",
+      "layer": "object",
+      "pre_rule": "or_pre_deny_005",
+      "dir": "root/d00001/d00007/d00018"
+    },
+    {
+      "oid": "obj_file_000004",
+      "entry_id": "e_file_000004",
+      "path": "root/d00001/d00007/d00018/d00020/d00026/f000004.dat",
+      "layer": "path",
+      "pre_rule": "pr_pre_deny_006",
+      "dir": "root/d00001/d00007/d00018/d00020/d00026"
+    },
+    {
+      "oid": "obj_file_000246",
+      "entry_id": "e_file_000246",
+      "path": "root/d00001/d00007/d00009/d00045/d00057/f000246.dat",
+      "layer": "object",
+      "pre_rule": "or_pre_deny_007",
+      "dir": "root/d00001/d00007/d00009/d00045/d00057"
+    }
+  ]
+}

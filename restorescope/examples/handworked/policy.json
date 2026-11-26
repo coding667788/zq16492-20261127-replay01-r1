@@ -1,0 +1,29 @@
+{
+  "policy_id": "handworked-policy",
+  "operator": "op",
+  "sensitive_objects": ["obj_salary", "obj_plan"],
+  "business_objects": ["obj_public", "obj_ledger"],
+  "candidates": [
+    {
+      "id": "c1",
+      "action": "add_path_rule",
+      "cost": 5,
+      "path": "a/b",
+      "principal": "g_emp",
+      "effect": "deny",
+      "rule_id": "rc1_path_deny"
+    },
+    {
+      "id": "c2",
+      "action": "remove_path_rule",
+      "cost": 9,
+      "rule_id": "pr_b_allow_emp"
+    },
+    {
+      "id": "c3",
+      "action": "remove_object_rule",
+      "cost": 2,
+      "rule_id": "or_salary_allow_emp"
+    }
+  ]
+}

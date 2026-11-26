@@ -1,0 +1,148 @@
+{
+  "policy_id": "synth-medium-policy",
+  "operator": "u0000",
+  "sensitive_objects": [
+    "obj_file_000266",
+    "obj_file_000027",
+    "obj_file_000000",
+    "obj_file_000397",
+    "obj_file_000192",
+    "obj_file_000332",
+    "obj_file_000004",
+    "obj_file_000246"
+  ],
+  "business_objects": [
+    "obj_file_000022",
+    "obj_file_000325",
+    "obj_file_000322",
+    "obj_file_000025",
+    "obj_file_000089",
+    "obj_file_000169",
+    "obj_file_000385",
+    "obj_file_000051",
+    "obj_file_000121",
+    "obj_file_000189"
+  ],
+  "candidates": [
+    {
+      "id": "c_deny_path_000",
+      "action": "add_path_rule",
+      "cost": 3,
+      "path": "root/d00001/d00032/d00034",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_path_000"
+    },
+    {
+      "id": "c_remove_allow_000",
+      "action": "remove_path_rule",
+      "cost": 6,
+      "rule_id": "r_restore_allow_000"
+    },
+    {
+      "id": "c_deny_obj_001",
+      "action": "add_object_rule",
+      "cost": 7,
+      "object_id": "obj_file_000027",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_obj_001"
+    },
+    {
+      "id": "c_remove_allow_001",
+      "action": "remove_object_rule",
+      "cost": 9,
+      "rule_id": "r_restore_allow_001"
+    },
+    {
+      "id": "c_deny_path_002",
+      "action": "add_path_rule",
+      "cost": 1,
+      "path": "root/d00001/d00007/d00009/d00011/d00033/d00035/d00047/d00051/d00061",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_path_002"
+    },
+    {
+      "id": "c_remove_allow_002",
+      "action": "remove_path_rule",
+      "cost": 7,
+      "rule_id": "r_restore_allow_002"
+    },
+    {
+      "id": "c_deny_obj_003",
+      "action": "add_object_rule",
+      "cost": 7,
+      "object_id": "obj_file_000397",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_obj_003"
+    },
+    {
+      "id": "c_remove_allow_003",
+      "action": "remove_object_rule",
+      "cost": 3,
+      "rule_id": "r_restore_allow_003"
+    },
+    {
+      "id": "c_deny_path_004",
+      "action": "add_path_rule",
+      "cost": 8,
+      "path": "root/d00003/d00017/d00028/d00075",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_path_004"
+    },
+    {
+      "id": "c_remove_allow_004",
+      "action": "remove_path_rule",
+      "cost": 1,
+      "rule_id": "r_restore_allow_004"
+    },
+    {
+      "id": "c_deny_obj_005",
+      "action": "add_object_rule",
+      "cost": 8,
+      "object_id": "obj_file_000332",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_obj_005"
+    },
+    {
+      "id": "c_remove_allow_005",
+      "action": "remove_object_rule",
+      "cost": 7,
+      "rule_id": "r_restore_allow_005"
+    },
+    {
+      "id": "c_deny_path_006",
+      "action": "add_path_rule",
+      "cost": 8,
+      "path": "root/d00001/d00007/d00018/d00020/d00026",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_path_006"
+    },
+    {
+      "id": "c_remove_allow_006",
+      "action": "remove_path_rule",
+      "cost": 8,
+      "rule_id": "r_restore_allow_006"
+    },
+    {
+      "id": "c_deny_obj_007",
+      "action": "add_object_rule",
+      "cost": 1,
+      "object_id": "obj_file_000246",
+      "principal": "g_restore",
+      "effect": "deny",
+      "rule_id": "rc_deny_obj_007"
+    },
+    {
+      "id": "c_remove_allow_007",
+      "action": "remove_object_rule",
+      "cost": 9,
+      "rule_id": "r_restore_allow_007"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "manifest_id": "handworked-before",
+  "users": [
+    {"id": "alice", "groups": ["g_emp"]},
+    {"id": "bob", "groups": ["g_emp"]},
+    {"id": "carol", "groups": ["g_hr"]},
+    {"id": "op", "groups": ["g_ops"]}
+  ],
+  "groups": [
+    {"id": "g_all", "parents": []},
+    {"id": "g_emp", "parents": ["g_all"]},
+    {"id": "g_hr", "parents": ["g_all"]},
+    {"id": "g_ops", "parents": []}
+  ],
+  "objects": [
+    {"id": "dir_a", "type": "directory"},
+    {"id": "dir_b", "type": "directory"},
+    {"id": "dir_alias", "type": "directory"},
+    {"id": "obj_salary", "type": "file"},
+    {"id": "obj_plan", "type": "file"},
+    {"id": "obj_public", "type": "file"},
+    {"id": "obj_ledger", "type": "file"}
+  ],
+  "entries": [
+    {"id": "e_a", "path": "a", "object_id": "dir_a"},
+    {"id": "e_b", "path": "a/b", "object_id": "dir_b", "inherit_break": true},
+    {"id": "e_alias", "path": "alias", "object_id": "dir_b"},
+    {"id": "e_salary", "path": "a/b/salary.dat", "object_id": "obj_salary"},
+    {"id": "e_salary_alias", "path": "alias/salary.dat", "object_id": "obj_salary"},
+    {"id": "e_plan", "path": "a/b/plan.doc", "object_id": "obj_plan"},
+    {"id": "e_public", "path": "a/public.txt", "object_id": "obj_public"},
+    {"id": "e_ledger", "path": "a/b/ledger.xls", "object_id": "obj_ledger"}
+  ],
+  "path_rules": [
+    {"id": "pr_root_all", "path": "/", "principal": "g_all", "effect": "allow", "kind": "traverse"},
+    {"id": "pr_root_ops", "path": "/", "principal": "g_ops", "effect": "allow", "kind": "traverse"},
+    {"id": "pr_a_allow_all", "path": "a", "principal": "g_all", "effect": "allow", "kind": "traverse"},
+    {"id": "pr_a_allow_ops", "path": "a", "principal": "g_ops", "effect": "allow", "kind": "traverse"},
+    {"id": "pr_b_allow_hr", "path": "a/b", "principal": "g_hr", "effect": "allow", "kind": "traverse"},
+    {"id": "pr_b_allow_ops", "path": "a/b", "principal": "g_ops", "effect": "allow", "kind": "traverse"},
+    {"id": "pr_alias_deny_emp", "path": "alias", "principal": "g_emp", "effect": "deny", "kind": "traverse"}
+  ],
+  "object_rules": [
+    {"id": "or_salary_allow_hr", "object_id": "obj_salary", "principal": "g_hr", "effect": "allow"},
+    {"id": "or_salary_deny_emp", "object_id": "obj_salary", "principal": "g_emp", "effect": "deny"},
+    {"id": "or_plan_allow_all", "object_id": "obj_plan", "principal": "g_all", "effect": "allow"},
+    {"id": "or_public_allow_all", "object_id": "obj_public", "principal": "g_all", "effect": "allow"},
+    {"id": "or_public_allow_ops", "object_id": "obj_public", "principal": "g_ops", "effect": "allow"},
+    {"id": "or_ledger_allow_all", "object_id": "obj_ledger", "principal": "g_all", "effect": "allow"},
+    {"id": "or_ledger_allow_ops", "object_id": "obj_ledger", "principal": "g_ops", "effect": "allow"}
+  ],
+  "sensitive_objects": ["obj_salary", "obj_plan"],
+  "business_objects": ["obj_ledger", "obj_public"]
+}
